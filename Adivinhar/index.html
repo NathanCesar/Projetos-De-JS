@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Adivinhar o Número</h1>
+    </header>
+
+    <section>
+
+        <div>
+            <p>Digite um número entre 1 e 100 
+                <input type="number" name="Numero" id="txtn">
+                <input type="button" value="Palpite" onclick="Palpite()">
+            </p>
+            <select name="Historico" id="TabHis" size="7"></select>
+            <p><input type="button" value="Reiniciar" onclick="Reiniciar()"></p>
+
+        </div>
+        <div id="res">
+            
+
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>&copy;NathanCesar</p>
+
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

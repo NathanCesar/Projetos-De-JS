@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Calculadora</h1>
+    </header>
+
+    <section>
+        <div>
+            Digite a nota do aluno: 
+            <input type="number" name="nota" id="txtnota">
+            <input type="button" value="Adicionar" onclick="Adicionar()">
+            <br><br>
+            <select name="tabnota" id="tabnota" size="3"></select>
+            <br>
+            <input type="button" value="Calcular" onclick="Calcular()">
+        </div>
+        <div id="res">
+            Resultado...
+
+
+        </div>
+    </section>
+
+    <footer>
+
+        <p>&copy;NathanCesar</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Cadastro de Alunos</h1>
+    </header>
+
+    <section>
+
+        <div>
+            <h3>CADASTRAR ALUNOS</h3>
+            <p>Digite o nome do Aluno(a): <input type="text" name="Nome" id="Nome" onkeydown="if(event.key == 'Enter') Proximo()"></p>
+            <p>Digite a idade do Aluno(a): <input type="number" name="Idade" id="Idade" onkeydown="if(event.key == 'Enter') Proximo()"></p>
+            <p>Digite o curso do Aluno(a) <input type="text" name="Curso" id="Curso" onkeydown="if(event.key == 'Enter') Proximo()"></p>
+            <input type="button" value="Cadastrar" onclick="Cadastrar()">
+            <p id="TotalDeAlunos"></p>
+            <p>Procurar Aluno:
+            <input type="text" name="NomeAluno" id="NomeAluno">
+            <input type="button" value="Procurar" onclick="Procurar()">
+            </p>
+            <select name="TabAlunos" id="TabAlunos"></select>
+        </div>
+        <div id="res">
+
+
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>&copy;NathanCesar</p>
+
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
